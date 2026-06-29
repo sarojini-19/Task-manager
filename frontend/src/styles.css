@@ -1,0 +1,17 @@
+body {
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.card {
+  border: none;
+}
+
+.alert {
+  margin-top: 1rem;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
